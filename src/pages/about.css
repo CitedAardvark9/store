@@ -1,0 +1,27 @@
+.about-container {
+  padding: 20px;
+}
+
+.about-container img {
+  margin-top: 15px;
+  border-radius: 8px;
+}
+.status {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.open {
+  color: green;
+  font-weight: bold;
+}
+
+.closed {
+  color: red;
+  font-weight: bold;
+}
+
+.about-img {
+  margin-top: 20px;
+  border-radius: 8px;
+}
